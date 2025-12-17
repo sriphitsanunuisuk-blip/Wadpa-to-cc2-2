@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>วัดมหาพุทธาราม (วัดพระโต) จ.ศรีสะเกษ</title>
+    <meta name="description" content="วัดมหาพุทธาราม (วัดพระโต) พระอารามหลวง จังหวัดศรีสะเกษ ศูนย์รวมจิตใจชาวศรีสะเกษ สักการะหลวงพ่อโต">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Font (Optional: Sarabun or similar for Thai) -->
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+        }
+        .text-overlay {
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+            color: transparent;
+        }
+        @keyframes fade-in-up {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-fade-in-up {
+            animation: fade-in-up 0.8s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-stone-50 font-sans text-stone-800">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4 bg-transparent text-white">
+        <div class="container mx-auto px-4 md:px-6 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-gradient-to-br from-yellow-500 to-orange-600 rounded-full flex items-center justify-center shadow-lg border-2 border-white">
+                    <span class="text-white font-serif font-bold text-2xl">พ</span>
+                </div>
+                <div class="flex flex-col">
+                    <span id="nav-title" class="font-bold text-lg md:text-xl leading-none drop-shadow-md">
+                        วัดมหาพุทธาราม (วัดพระโต)
+                    </span>
+                    <span id="nav-subtitle" class="text-xs text-yellow-100">
+                        พระอารามหลวง จ.ศรีสะเกษ
+                    </span>
+                </div>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div id="desktop-menu" class="hidden md:flex items-center gap-8">
+                <a href="#home" class="hover:text-yellow-400 transition-colors font-medium">หน้าแรก</a>
+                <a href="#history" class="hover:text-yellow-400 transition-colors font-medium">ประวัติวัด</a>
+                <a href="#luangphoto" class="hover:text-yellow-400 transition-colors font-medium">หลวงพ่อโต</a>
+                <a href="#virtualtour" class="hover:text-yellow-400 transition-colors font-medium">ทัวร์ 360°</a>
+                <a href="#merit" class="hover:text-yellow-400 transition-colors font-medium">ร่วมทำบุญ</a>
+                <a href="#contact" class="hover:text-yellow-400 transition-colors font-medium">ติดต่อ</a>
+                <a href="https://www.facebook.com/profile.php?id=100083066355815" target="_blank" rel="noopener noreferrer" 
+                   class="bg-yellow-500 hover:bg-yellow-600 text-white px-6 py-2 rounded-full transition-all shadow-md flex items-center gap-2 border border-white/30" id="nav-cta">
+                    <i data-lucide="facebook" class="w-4 h-4"></i>
+                    ติดตามข่าวสาร
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden p-2 text-white">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-white shadow-xl py-4 flex flex-col items-center gap-4 border-t border-stone-100 text-stone-800">
+            <a href="#home" class="mobile-link w-full text-center py-2 hover:bg-stone-100">หน้าแรก</a>
+            <a href="#history" class="mobile-link w-full text-center py-2 hover:bg-stone-100">ประวัติวัด</a>
+            <a href="#luangphoto" class="mobile-link w-full text-center py-2 hover:bg-stone-100">หลวงพ่อโต</a>
+            <a href="#virtualtour" class="mobile-link w-full text-center py-2 hover:bg-stone-100">ทัวร์ 360°</a>
+            <a href="#merit" class="mobile-link w-full text-center py-2 hover:bg-stone-100">ร่วมทำบุญ</a>
+            <a href="#contact" class="mobile-link w-full text-center py-2 hover:bg-stone-100">ติดต่อ</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
+        <!-- Background Image: ใช้ภาพที่มีลักษณะคล้ายหลวงพ่อโต (พระพุทธรูปองค์ใหญ่สีทอง) -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1559828552-094c9695669f?q=80&w=1920&auto=format&fit=crop" 
+                 alt="วัดมหาพุทธาราม (วัดพระโต)" 
+                 class="w-full h-full object-cover"
+                 onerror="this.src='https://images.unsplash.com/photo-1599587288730-10cb994356e6?auto=format&fit=crop&q=80&w=800'">
+            <div class="absolute inset-0 bg-gradient-to-b from-stone-900/70 via-stone-900/30 to-stone-900/90"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 md:px-6 relative z-10 text-center text-white">
+            <div class="mb-6 inline-flex items-center gap-2 px-4 py-1.5 bg-yellow-500/20 backdrop-blur-md border border-yellow-400/30 rounded-full text-yellow-200 text-sm font-medium tracking-wide animate-fade-in-up">
+                <i data-lucide="star" class="w-3.5 h-3.5 text-yellow-400 fill-current"></i>
+                วัดคู่บ้านคู่เมือง ศรีสะเกษ
+            </div>
+            
+            <div class="relative">
+                <!-- Background Text Overlay Effect -->
+                <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-[5rem] md:text-[8rem] lg:text-[10rem] font-bold text-white/5 whitespace-nowrap pointer-events-none select-none">
+                   Wat Phra To
+                </div>
+                
+                <h1 class="relative text-4xl md:text-6xl lg:text-7xl font-bold mb-4 tracking-tight leading-tight drop-shadow-2xl">
+                  วัดมหาพุทธาราม
+                </h1>
+                <h2 class="relative text-2xl md:text-4xl font-serif text-yellow-400 mb-8 drop-shadow-lg font-medium">
+                  (วัดพระโต)
+                </h2>
+            </div>
+
+            <p class="text-lg md:text-2xl text-stone-200 max-w-2xl mx-auto mb-10 font-light leading-relaxed drop-shadow-md">
+                สักการะ "หลวงพ่อโต" พระพุทธรูปศักดิ์สิทธิ์องค์ใหญ่ <br class="hidden md:block"/>
+                ศูนย์รวมจิตใจชาวศรีสะเกษ สืบสานศรัทธากว่า ๒๐๐ ปี
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#merit" class="w-full sm:w-auto bg-gradient-to-r from-yellow-500 to-orange-600 hover:from-yellow-400 hover:to-orange-500 text-white px-8 py-3.5 rounded-full text-lg font-medium transition-all shadow-[0_0_20px_rgba(234,179,8,0.4)] flex items-center justify-center gap-2">
+                    <i data-lucide="heart" class="w-5 h-5 fill-current"></i>
+                    ร่วมทำบุญออนไลน์
+                </a>
+                <a href="#virtualtour" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/30 text-white px-8 py-3.5 rounded-full text-lg font-medium transition-all flex items-center justify-center gap-2 hover:shadow-lg">
+                    <i data-lucide="globe" class="w-5 h-5 fill-current"></i>
+                    ชมทัวร์เสมือนจริง 360°
+                </a>
+            </div>
+        </div>
+        
+        <!-- Decorative elements -->
+        <div class="absolute bottom-0 left-0 w-full h-24 bg-gradient-to-t from-stone-50 to-transparent"></div>
+    </section>
+
+    <!-- History Section -->
+    <section id="history" class="py-20 bg-stone-50">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <div class="md:w-1/2 relative">
+                    <div class="absolute -top-4 -left-4 w-20 h-20 bg-yellow-200 rounded-full opacity-50 blur-xl"></div>
+                    <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-orange-200 rounded-full opacity-30 blur-2xl"></div>
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white transform rotate-2 hover:rotate-0 transition-transform duration-500">
+                        <img src="https://images.unsplash.com/photo-1563297746-b333425026e6?q=80&w=800&auto=format&fit=crop" 
+                             alt="หลวงพ่อโต วัดมหาพุทธาราม" 
+                             class="w-full h-auto object-cover aspect-[4/3]"
+                             onerror="this.src='https://placehold.co/800x600/eab308/ffffff?text=Wat+Phra+To'">
+                    </div>
+                    <div class="absolute bottom-4 left-4 bg-white/90 backdrop-blur px-4 py-2 rounded-lg shadow-lg">
+                        <p class="text-sm font-bold text-stone-800">ก่อตั้งเมื่อ พ.ศ. ๒๓๒๘</p>
+                    </div>
+                </div>
+                <div class="md:w-1/2 space-y-6">
+                    <div class="flex items-center gap-3">
+                        <div class="h-px w-8 bg-yellow-600"></div>
+                        <span class="text-yellow-600 font-bold uppercase tracking-wider text-sm">ตำนานคู่เมือง</span>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-stone-800 leading-tight">
+                        จาก "วัดป่าแดง" สู่ <br/>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-600 to-orange-700">
+                            วัดมหาพุทธาราม
+                        </span>
+                    </h2>
+                    <p class="text-stone-600 leading-relaxed text-lg text-justify">
+                        วัดมหาพุทธาราม หรือที่ชาวบ้านเรียกขานว่า <strong>"วัดพระโต"</strong> เดิมชื่อ "วัดป่าแดง" สร้างขึ้นเมื่อปี พ.ศ. ๒๓๒๘ ในสมัยที่พระยาวิเศษภักดี (ชม) ย้ายเมืองศรีสะเกษมาตั้งมั่นใหม่ ในขณะถางป่าสร้างเมือง ได้ค้นพบ <strong>"หลวงพ่อโต"</strong> ประดิษฐานอยู่กลางป่าแดง จึงได้สร้างวัดขึ้น ณ บริเวณนั้น
+                    </p>
+                    <p class="text-stone-600 leading-relaxed text-lg text-justify">
+                        ปัจจุบันเป็นพระอารามหลวงชั้นตรี และเป็นศูนย์รวมศรัทธาของชาวศรีสะเกษ โดยเฉพาะในช่วงเทศกาลสงกรานต์ จะมีประเพณีสรงน้ำหลวงพ่อโตที่ปฏิบัติสืบทอดกันมาอย่างยาวนาน
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Virtual Tour 360 Section -->
+    <section id="virtualtour" class="py-20 bg-white relative">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-stone-800">ทัวร์เสมือนจริง 360°</h2>
+                    <p class="mt-2 text-stone-500">สำรวจความงดงามภายในวัดและกราบนมัสการหลวงพ่อโตเสมือนได้ไปสถานที่จริง</p>
+                </div>
+            </div>
+
+            <div class="relative rounded-2xl overflow-hidden shadow-2xl aspect-video bg-stone-900">
+                <iframe
+                    class="absolute top-0 left-0 w-full h-full"
+                    src="https://my.matterport.com/show/?m=dP6UBn6DKiB&play=1"
+                    title="Virtual Tour 360"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; xr-spatial-tracking"
+                    allowfullscreen
+                ></iframe>
+            </div>
+            <div class="text-center mt-6">
+                <p class="text-sm text-stone-500">
+                    <i data-lucide="mouse-pointer-2" class="inline w-4 h-4 mr-1"></i> คลิกและลากเมาส์เพื่อหมุนดูรอบทิศทาง หรือคลิกที่จุดเพื่อเดินชมภายในวัด
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="py-20 bg-stone-50">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-stone-800">ปฏิทินงานบุญ</h2>
+                    <p class="mt-2 text-stone-500">กำหนดการและกิจกรรมสำคัญภายในวัดมหาพุทธาราม</p>
+                </div>
+                <a href="https://www.facebook.com/profile.php?id=100083066355815" target="_blank" rel="noopener noreferrer" class="text-yellow-600 font-medium hover:text-yellow-700 flex items-center gap-1">
+                    ดูทั้งหมด <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Event 1 -->
+                <div class="bg-white rounded-xl p-6 border border-stone-100 hover:shadow-lg transition-all hover:border-yellow-200 group">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-stone-50 p-3 rounded-lg text-center min-w-[70px] shadow-sm group-hover:bg-yellow-500 group-hover:text-white transition-colors">
+                            <span class="block text-2xl font-bold leading-none">13-15</span>
+                            <span class="text-xs">เม.ย.</span>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-stone-800 mb-1 group-hover:text-yellow-700 transition-colors">ประเพณีสรงน้ำหลวงพ่อโต</h3>
+                            <div class="flex items-center gap-2 text-stone-500 text-sm">
+                                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                                08:00 - 18:00 น.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="bg-white rounded-xl p-6 border border-stone-100 hover:shadow-lg transition-all hover:border-yellow-200 group">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-stone-50 p-3 rounded-lg text-center min-w-[70px] shadow-sm group-hover:bg-yellow-500 group-hover:text-white transition-colors">
+                            <span class="block text-2xl font-bold leading-none">25</span>
+                            <span class="text-xs">ต.ค.</span>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-stone-800 mb-1 group-hover:text-yellow-700 transition-colors">งานทอดกฐินสามัคคี</h3>
+                            <div class="flex items-center gap-2 text-stone-500 text-sm">
+                                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                                09:00 เป็นต้นไป
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="bg-white rounded-xl p-6 border border-stone-100 hover:shadow-lg transition-all hover:border-yellow-200 group">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-stone-50 p-3 rounded-lg text-center min-w-[70px] shadow-sm group-hover:bg-yellow-500 group-hover:text-white transition-colors">
+                            <span class="block text-2xl font-bold leading-none">ทุกวัน</span>
+                            <span class="text-xs">พระ</span>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-stone-800 mb-1 group-hover:text-yellow-700 transition-colors">สวดมนต์ทำวัตรเย็น</h3>
+                            <div class="flex items-center gap-2 text-stone-500 text-sm">
+                                <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                                18:00 น.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Merit Opportunities Section -->
+    <section id="merit" class="py-20 bg-white">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="text-center mb-16">
+                <span class="text-yellow-600 font-medium tracking-wide">สะพานบุญ</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-stone-800 mt-2 mb-4">ช่องทางร่วมทำบุญ</h2>
+                <div class="w-24 h-1 bg-yellow-500 mx-auto rounded-full"></div>
+                <p class="mt-4 text-stone-600 max-w-2xl mx-auto">
+                    ขอเชิญผู้มีจิตศรัทธาร่วมบริจาคสมทบทุนเพื่อบูรณปฏิสังขรณ์วัดและบำรุงพระพุทธศาสนา
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Merit Item 1 -->
+                <div class="bg-stone-50 rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col h-full border border-stone-100">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1601928365598-2c753023496b?q=80&w=800&auto=format&fit=crop" 
+                             alt="บูชาหลวงพ่อโต" 
+                             class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500"
+                             onerror="this.src='https://placehold.co/800x600/eab308/ffffff?text=Wat+Phra+To'">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-yellow-700 shadow-sm">
+                            เปิดทุกวัน
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-lg font-bold text-stone-800 mb-2">บูชาหลวงพ่อโต</h3>
+                        <p class="text-sm text-stone-500 mb-4 flex-grow leading-relaxed">ร่วมทำบุญดอกไม้ธูปเทียนทองคำเปลว ปิดทองหลวงพ่อโต พระพุทธรูปศักดิ์สิทธิ์คู่บ้านคู่เมืองศรีสะเกษ เพื่อความเป็นสิริมงคล</p>
+                        <div class="pt-4 border-t border-stone-200">
+                            <a href="https://www.facebook.com/profile.php?id=100083066355815" target="_blank" rel="noopener noreferrer" class="w-full bg-white hover:bg-yellow-500 hover:text-white text-stone-600 py-2 rounded-lg transition-colors flex items-center justify-center gap-2 text-sm font-medium border border-stone-200 hover:border-transparent">
+                                <i data-lucide="heart" class="w-4 h-4"></i> ร่วมทำบุญ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Merit Item 2 -->
+                <div class="bg-stone-50 rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col h-full border border-stone-100">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?q=80&w=800&auto=format&fit=crop" 
+                             alt="บูรณะพระวิหาร" 
+                             class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500"
+                             onerror="this.src='https://placehold.co/800x600/eab308/ffffff?text=Wat+Phra+To'">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-yellow-700 shadow-sm">
+                            โครงการต่อเนื่อง
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-lg font-bold text-stone-800 mb-2">บูรณะพระวิหาร</h3>
+                        <p class="text-sm text-stone-500 mb-4 flex-grow leading-relaxed">ร่วมสมทบทุนบูรณปฏิสังขรณ์พระวิหารหลวงพ่อโต และภาพจิตรกรรมฝาผนังที่บอกเล่าเรื่องราวพุทธประวัติให้คงอยู่สืบไป</p>
+                        <div class="pt-4 border-t border-stone-200">
+                            <a href="https://www.facebook.com/profile.php?id=100083066355815" target="_blank" rel="noopener noreferrer" class="w-full bg-white hover:bg-yellow-500 hover:text-white text-stone-600 py-2 rounded-lg transition-colors flex items-center justify-center gap-2 text-sm font-medium border border-stone-200 hover:border-transparent">
+                                <i data-lucide="heart" class="w-4 h-4"></i> ร่วมทำบุญ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Merit Item 3 -->
+                <div class="bg-stone-50 rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col h-full border border-stone-100">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=800&auto=format&fit=crop" 
+                             alt="โรงทานวันพระ" 
+                             class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500"
+                             onerror="this.src='https://placehold.co/800x600/eab308/ffffff?text=Wat+Phra+To'">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-yellow-700 shadow-sm">
+                            ทุกวันพระ
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-lg font-bold text-stone-800 mb-2">โรงทานวันพระ</h3>
+                        <p class="text-sm text-stone-500 mb-4 flex-grow leading-relaxed">ขอเชิญผู้มีจิตศรัทธราร่วมเป็นเจ้าภาพโรงทาน แจกอาหารแก่ผู้มาทำบุญในวันพระและวันสำคัญทางศาสนา</p>
+                        <div class="pt-4 border-t border-stone-200">
+                            <a href="https://www.facebook.com/profile.php?id=100083066355815" target="_blank" rel="noopener noreferrer" class="w-full bg-white hover:bg-yellow-500 hover:text-white text-stone-600 py-2 rounded-lg transition-colors flex items-center justify-center gap-2 text-sm font-medium border border-stone-200 hover:border-transparent">
+                                <i data-lucide="heart" class="w-4 h-4"></i> ร่วมทำบุญ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Merit Item 4 -->
+                <div class="bg-stone-50 rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col h-full border border-stone-100">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1604516793679-234a1499821f?q=80&w=800&auto=format&fit=crop" 
+                             alt="ค่าน้ำ-ค่าไฟวัด" 
+                             class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500"
+                             onerror="this.src='https://placehold.co/800x600/eab308/ffffff?text=Wat+Phra+To'">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-yellow-700 shadow-sm">
+                            รับบริจาคตลอดปี
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-lg font-bold text-stone-800 mb-2">ค่าน้ำ-ค่าไฟวัด</h3>
+                        <p class="text-sm text-stone-500 mb-4 flex-grow leading-relaxed">อานิสงส์แห่งแสงสว่าง ร่วมชำระหนี้สงฆ์ ค่าน้ำค่าไฟ เพื่อให้วัดเป็นศูนย์กลางในการปฏิบัติธรรมของชุมชนต่อไป</p>
+                        <div class="pt-4 border-t border-stone-200">
+                            <a href="https://www.facebook.com/profile.php?id=100083066355815" target="_blank" rel="noopener noreferrer" class="w-full bg-white hover:bg-yellow-500 hover:text-white text-stone-600 py-2 rounded-lg transition-colors flex items-center justify-center gap-2 text-sm font-medium border border-stone-200 hover:border-transparent">
+                                <i data-lucide="heart" class="w-4 h-4"></i> ร่วมทำบุญ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="bg-stone-900 text-stone-400 py-16 border-t border-stone-800">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 lg:col-span-1">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-yellow-600 rounded-full flex items-center justify-center text-white font-bold text-xl font-serif">พ</div>
+                        <div>
+                            <span class="block font-bold text-xl text-white">วัดมหาพุทธาราม</span>
+                            <span class="block text-xs text-yellow-500">(วัดพระโต) จ.ศรีสะเกษ</span>
+                        </div>
+                    </div>
+                    <p class="text-sm leading-relaxed mb-6">
+                        พระอารามหลวงชั้นตรี ชนิดสามัญ ศูนย์รวมจิตใจของชาวจังหวัดศรีสะเกษ ที่ประดิษฐานหลวงพ่อโต
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="https://www.facebook.com/profile.php?id=100083066355815" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-stone-800 flex items-center justify-center hover:bg-yellow-600 hover:text-white transition-colors">
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-stone-800 flex items-center justify-center hover:bg-yellow-600 hover:text-white transition-colors">
+                            <i data-lucide="phone" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-6 text-lg">เมนูนำทาง</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#home" class="hover:text-yellow-500 transition-colors flex items-center gap-2"><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i> หน้าแรก</a></li>
+                        <li><a href="#history" class="hover:text-yellow-500 transition-colors flex items-center gap-2"><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i> ประวัติวัด</a></li>
+                        <li><a href="#luangphoto" class="hover:text-yellow-500 transition-colors flex items-center gap-2"><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i> หลวงพ่อโต</a></li>
+                        <li><a href="#virtualtour" class="hover:text-yellow-500 transition-colors flex items-center gap-2"><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i> ทัวร์ 360°</a></li>
+                        <li><a href="#merit" class="hover:text-yellow-500 transition-colors flex items-center gap-2"><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i> ร่วมทำบุญ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-6 text-lg">ข้อมูลติดต่อ</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="map-pin" class="w-4.5 h-4.5 text-yellow-600 mt-0.5 flex-shrink-0"></i>
+                            <span>ถนนขุขันธ์ ต.เมืองเหนือ <br/>อ.เมือง จ.ศรีสะเกษ 33000</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="phone" class="w-4.5 h-4.5 text-yellow-600 flex-shrink-0"></i>
+                            <span>045-612-XXX (สำนักงานวัด)</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="users" class="w-4.5 h-4.5 text-yellow-600 flex-shrink-0"></i>
+                            <span>เปิดให้เข้าชม: 06:00 - 18:00 น.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-stone-800 p-6 rounded-xl">
+                    <h4 class="text-white font-bold mb-4 flex items-center gap-2">
+                        <i data-lucide="heart" class="w-4.5 h-4.5 text-yellow-500"></i> บัญชีวัดพระโต
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                        <p class="text-stone-300">ธนาคารกรุงไทย</p>
+                        <p class="text-xl font-mono text-white tracking-wider">XXX-X-XXXXX-X</p>
+                        <p class="text-stone-400 text-xs">ชื่อบัญชี: วัดมหาพุทธาราม</p>
+                    </div>
+                    <a href="https://www.facebook.com/profile.php?id=100083066355815" target="_blank" rel="noopener noreferrer" class="block w-full text-center mt-4 py-2 bg-yellow-700/50 hover:bg-yellow-600 text-yellow-100 rounded text-xs transition-colors">
+                        แจ้งหลักฐานการโอนเงิน
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-stone-800 pt-8 text-center text-xs text-stone-500 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p>&copy; 2024 วัดมหาพุทธาราม (วัดพระโต). สงวนลิขสิทธิ์.</p>
+                <p>อนุโมทนาบุญกับผู้มีจิตศรัทธาทุกท่าน</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        const navTitle = document.getElementById('nav-title');
+        const navSubtitle = document.getElementById('nav-subtitle');
+        const desktopMenu = document.getElementById('desktop-menu');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const navCta = document.getElementById('nav-cta');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white/95', 'shadow-lg', 'backdrop-blur-sm', 'py-2');
+                navbar.classList.remove('bg-transparent', 'py-4', 'text-white');
+                navbar.classList.add('text-stone-800');
+                
+                navTitle.classList.remove('md:text-white', 'md:drop-shadow-md');
+                navSubtitle.classList.remove('md:text-yellow-100');
+                navSubtitle.classList.add('text-yellow-700');
+                
+                desktopMenu.classList.remove('text-white');
+                desktopMenu.classList.add('text-stone-700');
+                
+                mobileMenuBtn.classList.remove('text-white');
+                mobileMenuBtn.classList.add('text-stone-800');
+
+                navCta.classList.remove('border-white/30');
+
+            } else {
+                navbar.classList.remove('bg-white/95', 'shadow-lg', 'backdrop-blur-sm', 'py-2', 'text-stone-800');
+                navbar.classList.add('bg-transparent', 'py-4', 'text-white');
+                
+                navTitle.classList.add('md:text-white', 'md:drop-shadow-md');
+                navSubtitle.classList.add('md:text-yellow-100');
+                navSubtitle.classList.remove('text-yellow-700');
+                
+                desktopMenu.classList.add('text-white');
+                desktopMenu.classList.remove('text-stone-700');
+                
+                mobileMenuBtn.classList.add('text-white');
+                mobileMenuBtn.classList.remove('text-stone-800');
+
+                navCta.classList.add('border-white/30');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuIcon = mobileMenuBtn.querySelector('i');
+        
+        let isMenuOpen = false;
+
+        mobileMenuBtn.addEventListener('click', () => {
+            isMenuOpen = !isMenuOpen;
+            if (isMenuOpen) {
+                mobileMenu.classList.remove('hidden');
+                mobileMenuIcon.setAttribute('data-lucide', 'x');
+            } else {
+                mobileMenu.classList.add('hidden');
+                mobileMenuIcon.setAttribute('data-lucide', 'menu');
+            }
+            lucide.createIcons();
+        });
+
+        // Close mobile menu on link click
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                isMenuOpen = false;
+                mobileMenu.classList.add('hidden');
+                mobileMenuIcon.setAttribute('data-lucide', 'menu');
+                lucide.createIcons();
+            });
+        });
+    </script>
+</body>
+</html>
